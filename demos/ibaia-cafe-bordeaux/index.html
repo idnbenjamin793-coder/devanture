@@ -4,62 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ibaïa Café — restaurant · Bordeaux</title>
+<title>Ibaïa Café · restaurant à Bordeaux</title>
+<meta name="description" content="Ibaïa Café, restaurant à Bordeaux : horaires, adresse, téléphone.">
+<meta name="theme-color" content="#f3ece2">
+<link rel="preload" as="image" href="../../assets/photos/resto-4.webp">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <style>
-:root{--bg:#fbf6ef;--ink:#2a1d15;--acc:#b5452b;--soft:#f1dfd2;--head:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
-.demo{background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;text-align:center}
-.demo a{background:var(--bg);color:var(--ink);padding:4px 12px;border-radius:99px;text-decoration:none;font-weight:600}
-header{max-width:1040px;margin:0 auto;padding:64px 24px 40px;display:grid;gap:28px;overflow-wrap:anywhere}
-.mark{width:64px;height:64px;color:var(--acc)}
-.mark svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:600;color:var(--acc);margin:0}
-h1{font-family:var(--head);font-size:clamp(40px,8vw,84px);line-height:1;margin:6px 0 14px;letter-spacing:-.01em;font-weight:600}
-.tag{font-size:clamp(19px,2.4vw,24px);margin:0;max-width:34ch;opacity:.85}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--acc);color:#fff;text-decoration:none;font-weight:650;border:2px solid var(--acc)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-main{max-width:1040px;margin:0 auto;padding:0 24px 64px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
-section{background:#fff;border-radius:20px;padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 12px 32px -18px rgba(0,0,0,.18)}
-section.wide{grid-column:1/-1}
-h2{font-family:var(--head);font-size:28px;margin:0 0 14px;font-weight:600}
-.hours{width:100%;border-collapse:collapse}.hours th{text-align:left;padding:8px 12px 8px 0;white-space:nowrap;vertical-align:top}
-.hours td{padding:8px 0}.hours tr+tr{border-top:1px solid var(--soft)}
-ul.items{list-style:none;margin:0;padding:0}ul.items li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--soft)}
-ul.items em{font-style:normal;font-size:12px;background:var(--soft);padding:2px 8px;border-radius:99px;align-self:center}
-iframe{width:100%;height:280px;border:0;border-radius:14px;margin-top:12px;background:var(--soft)}
-.offer{background:var(--ink);color:var(--bg)}.offer h2{color:var(--bg)}.offer .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
-.muted{opacity:.85}.demo :focus-visible,.offer :focus-visible{outline-color:var(--bg)}.acc{margin:8px 0 0}
-footer{text-align:center;font-size:14px;padding:24px}
-@media (prefers-reduced-motion:no-preference){header>*{animation:up .6s both}header>*:nth-child(2){animation-delay:.08s}header>*:nth-child(3){animation-delay:.16s}}
-@keyframes up{from{opacity:0;transform:translateY(10px)}}
+:root{--bg:#f3ece2;--surface:#fbf7f1;--ink:#1e1a17;--mute:#5f5248;--line:#dfd2c0;--acc:#9a3f26;--on-acc:#fff;--acc-text:#9a3f26;
+--head:'Cormorant Garamond','Iowan Old Style',Georgia,serif;--body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--accent-font:'Cormorant Garamond','Iowan Old Style',Georgia,serif;--hw:600;--hls:-.015em;--htt:none;
+--radius:99px;--img-radius:4px;color-scheme:light}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--surface);padding:8px 12px;z-index:99}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.demo{background:#111;color:#f4efe7;font:500 13px/1.4 var(--body);padding:9px 16px;text-align:center}
+.demo a{color:#fff;font-weight:700;margin-left:6px;white-space:nowrap}
+.demo :focus-visible{outline-color:#fff}
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.brand{font:var(--hw) 22px/1 var(--head);letter-spacing:var(--hls);text-transform:var(--htt);text-decoration:none;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav.top .links{display:flex;gap:22px;font-size:15px}nav.top .links a{text-decoration:none;color:var(--mute)}nav.top .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--radius);background:var(--acc);color:var(--on-acc);text-decoration:none;font-weight:650;font-size:16px;border:1.5px solid var(--acc);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px var(--acc)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 35%,transparent)}
+.btn.small{padding:10px 18px;font-size:14px}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.kicker{font:600 13px/1.3 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--acc-text);margin:0 0 18px}
+h1{font:var(--hw) clamp(46px,7.4vw,104px)/.98 var(--head);letter-spacing:var(--hls);text-transform:var(--htt);margin:0 0 22px;overflow-wrap:anywhere}
+.tagline{font:italic 400 clamp(21px,2.4vw,28px)/1.35 var(--accent-font);color:var(--mute);margin:0 0 34px;max-width:30ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--mute);min-height:1.6em}
+.status i{width:9px;height:9px;border-radius:50%;background:#9a9a9a;box-shadow:0 0 0 4px color-mix(in srgb,#9a9a9a 22%,transparent)}
+.status.open i{background:#1f9d55;box-shadow:0 0 0 4px rgba(31,157,85,.18)}.status.open b{color:var(--ink)}
+.shot{position:relative;aspect-ratio:4/5;max-height:78vh;width:100%}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shape-arch .shot img{border-radius:999px 999px 18px 18px}
+.shape-frame .shot img{border-radius:2px}.shape-frame .shot:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--acc);z-index:-1}
+.shape-glow .shot img{border-radius:6px;box-shadow:0 30px 80px -30px color-mix(in srgb,var(--acc) 55%,transparent)}.shape-glow .shot:before{content:"";position:absolute;inset:-12px;border:1px solid color-mix(in srgb,var(--acc) 55%,transparent);border-radius:10px}
+.shape-slant .shot img{clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);border-radius:0}
+.shot .badge{position:absolute;left:-18px;bottom:28px;background:var(--surface);color:var(--ink);padding:14px 18px;border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35);font-size:14px;line-height:1.35;max-width:220px;border:1px solid var(--line)}
+.shot .badge b{display:block;font:var(--hw) 20px/1.15 var(--head);text-transform:var(--htt)}
+section{padding:clamp(56px,8vw,112px) 0}
+.eyebrow{font:600 12.5px/1.3 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--acc-text);margin:0 0 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ex{letter-spacing:.04em;text-transform:none;font:500 12px/1.4 var(--body);color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:2px 10px;vertical-align:middle;white-space:nowrap}
+h2{font:var(--hw) clamp(34px,4.6vw,58px)/1.04 var(--head);letter-spacing:var(--hls);text-transform:var(--htt);margin:0 0 22px}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--img-radius)}
+.about p.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:46ch}
+.sign{font:italic 400 24px/1.2 var(--accent-font);color:var(--acc-text);margin-top:26px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.facts b{color:var(--ink);font-weight:650}
+.items{background:var(--surface);border-block:1px solid var(--line)}
+.items .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,32px)}
+.card{background:var(--bg);border-radius:var(--img-radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s}.card:hover img{transform:scale(1.04)}
+.card .in{padding:22px 24px 26px}.card h3{font:var(--hw) 26px/1.15 var(--head);text-transform:var(--htt);letter-spacing:var(--hls);margin:0 0 8px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.band{position:relative;min-height:min(70vh,620px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;padding:80px 0}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.6))}
+.band .wrap{position:relative;z-index:1}
+.band q{display:block;font:italic var(--hw) clamp(34px,5.4vw,72px)/1.08 var(--accent-font);quotes:"« " " »";max-width:20ch;margin:0 auto 32px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.band .btn{background:#fff;color:#14110f;border-color:#fff}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start}
+.hours{width:100%;border-collapse:collapse;font-size:16.5px}
+.hours th{text-align:left;font-weight:600;padding:13px 16px 13px 0;width:40%}.hours td{padding:13px 0;color:var(--mute);text-align:right}
+.hours tr{border-bottom:1px solid var(--line)}.hours tr.today th,.hours tr.today td{color:var(--acc-text);font-weight:700}
+.hours tr.today th:after{content:" · aujourd'hui";font-weight:500;font-size:13px}
+.closed{opacity:.75}.hours-raw{font-size:17px}
+.mapbox{border-radius:var(--img-radius);overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.mapbox iframe{display:block;width:100%;height:340px;border:0;filter:grayscale(.35) contrast(1.05)}
+.mapbox .addr{padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.mapbox .addr p{margin:0}.mapbox .addr b{font:var(--hw) 22px/1.2 var(--head);text-transform:var(--htt);display:block}
+footer.site{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px;color:var(--mute)}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+footer.site .brand{font-size:28px;color:var(--ink);display:block;margin-bottom:6px;white-space:normal;overflow-wrap:anywhere}
+footer.site small{display:block;margin-top:28px;width:100%;font-size:13px}
+.offer{background:#111;color:#f4efe7;padding:clamp(56px,7vw,96px) 0;font-family:'Manrope',system-ui,sans-serif}
+.offer .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.offer .eyebrow{color:#e8c98f}.offer h2{font:600 clamp(32px,4.2vw,52px)/1.08 'Fraunces',Georgia,serif;text-transform:none;letter-spacing:-.01em;color:#fff}
+.offer ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}.offer li{padding-left:30px;position:relative;color:#d9d2c6}
+.offer li:before{content:"";position:absolute;left:2px;top:8px;width:13px;height:7px;border-left:2.5px solid #e8c98f;border-bottom:2.5px solid #e8c98f;transform:rotate(-45deg)}
+.offer .price{background:#1c1a17;border:1px solid #34302a;border-radius:22px;padding:34px}
+.offer .price .big{font:600 64px/1 'Fraunces',Georgia,serif;color:#fff;margin:6px 0 10px}
+.offer .price p{color:#cfc7ba;margin:0 0 22px}.offer .btn{background:#e8c98f;color:#14110f;border-color:#e8c98f;margin:0 10px 10px 0}
+.offer .btn.ghost{background:transparent;color:#f4efe7;border-color:#5a534a}.offer :focus-visible{outline-color:#e8c98f}
+.pill{position:fixed;right:18px;bottom:18px;z-index:30;background:#111;color:#fff;text-decoration:none;font:600 14px/1 'Manrope',system-ui,sans-serif;padding:13px 18px;border-radius:99px;box-shadow:0 14px 34px -12px rgba(0,0,0,.5);display:flex;gap:8px;align-items:center}
+.pill span{color:#e8c98f}
+.muted{color:var(--mute)}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.btn,.card img{transition:none}}
+@media (max-width:900px){
+ nav.top .links{display:none}
+ .hero .wrap,.about .wrap,.visit .wrap,.offer .wrap{grid-template-columns:1fr}
+ .hero .shot{order:-1;aspect-ratio:4/3;max-height:none}.shape-arch .hero .shot img{border-radius:220px 220px 14px 14px}
+ .shot .badge{left:12px;bottom:12px}
+ .grid3{grid-template-columns:1fr}
+ .about .pic{order:2}
+}
+@media (max-width:560px){nav.top .btn.small{display:none}.pill{left:12px;right:12px;justify-content:center}footer.site{padding-bottom:90px}}
+
 </style>
 </head>
-<body>
+<body class="shape-frame">
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="demo" role="note">Maquette gratuite préparée par Devanture pour Ibaïa Café. Ce n'est pas le site officiel de ce commerce. <a href="https://idnbenjamin793-coder.github.io/devanture/">Voir l'offre</a></div>
-<header>
-  <div class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M14 6v18M10 6v7a4 4 0 0 0 8 0V6M34 6c-4 2-6 7-6 12h6v16" /></svg></div>
-  <div>
-    <p class="kicker">restaurant · french · Bordeaux</p>
-    <h1>Ibaïa Café</h1>
-    <p class="tag">Cuisine maison, accueil chaleureux</p>
-  </div>
-  <div class="ctas"><a class='btn' href='tel:+33556004535'>Appeler</a><a class='btn ghost' href='https://www.google.com/maps/search/?api=1&amp;query=Iba%C3%AFa%20Caf%C3%A9%20Bordeaux' target='_blank' rel='noopener'>Itinéraire</a></div>
-</header>
+<div class='demo' role='note'>Aperçu gratuit préparé pour Ibaïa Café par Devanture. Ce n'est pas encore votre site officiel : textes d'exemple et photos d'illustration. <a href='#offre'>Voir l'offre</a></div>
+<nav class="top" aria-label="Navigation principale"><div class="wrap">
+ <a class="brand" href="#">Ibaïa Café</a>
+ <div class="links"><a href="#maison">La maison</a><a href="#selection">La carte</a><a href="#horaires">Horaires & accès</a></div>
+ <a class='btn small' href='tel:+33556004535'>Réserver une table</a>
+</div></nav>
 <main id="contenu">
-  <section><h2>Bienvenue</h2><p>Ibaïa Café, restaurant à Bordeaux. Retrouvez ici nos horaires, notre adresse et le moyen le plus simple de nous joindre.</p><p class='acc'>♿ Accessible en fauteuil roulant</p></section>
-  <section><h2>Horaires</h2><p class='muted'>Vos horaires apparaîtront ici.</p></section>
-  <section><h2>À la une</h2><ul class="items"><li><span>Plat du jour</span><em>exemple</em></li><li><span>Formule midi</span><em>exemple</em></li><li><span>Desserts maison</span><em>exemple</em></li></ul></section>
-  <section class="wide"><h2>Nous trouver</h2><p>Bordeaux</p>
-    <p><a href='tel:+33556004535'>+33556004535</a> · <a href="mailto:contact@ibaiacafe.fr">contact@ibaiacafe.fr</a></p><iframe title='Nous trouver' loading='lazy' src='https://www.openstreetmap.org/export/embed.html?bbox=-0.5734869,44.8473592,-0.5654869,44.852359199999995&layer=mapnik&marker=44.8498592,-0.5694869'></iframe></section>
-  <section class="wide offer" id="offre"><h2>Ce que vous voyez est déjà presque votre site</h2><p>Nous remplaçons les exemples par vos vrais textes et vos photos, puis nous le mettons en ligne en 72 h.</p><p><strong>490 €, payé uniquement une fois le site validé et en ligne.</strong></p>
-    <a class="btn" href="https://idnbenjamin793-coder.github.io/devanture/">Voir l'offre</a></section>
+<header class="hero"><div class="wrap">
+ <div>
+  <p class="kicker">restaurant · Bordeaux</p>
+  <h1>Ibaïa Café</h1>
+  <p class="tagline">Une cuisine de saison, servie avec soin.</p>
+  <div class="ctas"><a class='btn' href='tel:+33556004535'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Réserver une table</a><a class='btn ghost' href='https://www.google.com/maps/search/?api=1&amp;query=Iba%C3%AFa%20Caf%C3%A9%20Bordeaux' target='_blank' rel='noopener'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Itinéraire</a></div>
+  <p class="status" aria-live="polite"><i></i><span>Horaires et accès plus bas</span></p>
+ </div>
+ <div class="shot"><img src="../../assets/photos/resto-4.webp" alt="" width="960" height="1200" fetchpriority="high"><div class="badge"><b>Bordeaux</b>Restaurant</div></div>
+</div></header>
+
+<section class="about" id="maison"><div class="wrap">
+ <div class="pic rv"><img src="../../assets/photos/resto-5.webp" alt="" loading="lazy" width="960" height="1200"></div>
+ <div class="rv">
+  <p class="eyebrow">La maison <span class='ex'>texte d'exemple</span></p>
+  <h2>Le plaisir d&#x27;une vraie table</h2>
+  <p class="lead">Des produits choisis, une cuisine faite sur place et un service attentif : chez Ibaïa Café, on vient pour bien manger et on revient pour l&#x27;accueil.</p>
+  <p class="sign">L'équipe de Ibaïa Café</p>
+  <div class='facts'><span><b>Restaurant</b> à Bordeaux</span><span><b>Tél.</b> 05 56 00 45 35</span><span><b>Accès</b> fauteuil roulant</span></div>
+ </div>
+</div></section>
+
+<section class="items" id="selection"><div class="wrap">
+ <div class="head rv"><div><p class="eyebrow">La carte <span class='ex'>texte d'exemple</span></p><h2 style="margin:0">Ce qui vous attend</h2></div><a class='btn' href='tel:+33556004535'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Réserver une table</a></div>
+ <div class="grid3"><article class='card rv'><img src='../../assets/photos/resto-6.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Entrées de saison</h3><p>Ce que le marché offre de meilleur, travaillé simplement.</p></div></article><article class='card rv'><img src='../../assets/photos/resto-1.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Plats du moment</h3><p>Une carte courte qui change au fil des saisons.</p></div></article><article class='card rv'><img src='../../assets/photos/resto-2.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Desserts maison</h3><p>Pour finir le repas sur une belle note.</p></div></article></div>
+</div></section>
+
+<div class="band"><img src="../../assets/photos/resto-3.webp" alt="" loading="lazy"><div class="wrap rv"><q>Une table où l&#x27;on se sent bien.</q><a class='btn' href='tel:+33556004535'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Réserver une table</a></div></div>
+
+<section class="visit" id="horaires"><div class="wrap">
+ <div class="rv"><p class="eyebrow">Horaires</p><h2>Quand venir</h2><p class='muted'>Vos horaires apparaîtront ici.</p></div>
+ <div class="rv"><p class="eyebrow">Accès</p><h2>Nous trouver</h2>
+  <div class="mapbox"><iframe title='Plan d’accès à Ibaïa Café' loading='lazy' src='https://www.openstreetmap.org/export/embed.html?bbox=-0.5739869,44.847259199999996,-0.5649869000000001,44.8524592&amp;layer=mapnik&amp;marker=44.8498592,-0.5694869'></iframe><div class="addr"><p><b>Ibaïa Café, Bordeaux</b><a href="tel:+33556004535">05 56 00 45 35</a> · <a href="mailto:contact@ibaiacafe.fr">contact@ibaiacafe.fr</a></p><a class='btn ghost' href='https://www.google.com/maps/search/?api=1&amp;query=Iba%C3%AFa%20Caf%C3%A9%20Bordeaux' target='_blank' rel='noopener'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Itinéraire</a></div></div>
+ </div>
+</div></section>
 </main>
-<footer>Données publiques OpenStreetMap (ODbL). Pictogrammes : création Devanture.</footer>
+
+<footer class="site"><div class="wrap">
+ <div><span class="brand">Ibaïa Café</span>Restaurant à Bordeaux</div>
+ <div><a href="tel:+33556004535">05 56 00 45 35</a><br><a href="mailto:contact@ibaiacafe.fr">contact@ibaiacafe.fr</a></div>
+ <small>Photos d'illustration libres de droits (wordpress.org/photos, Wikimedia Commons). Horaires et coordonnées : données publiques OpenStreetMap (ODbL). Site conçu par Devanture.</small>
+</div></footer>
+<aside class="offer" id="offre" aria-label="L'offre Devanture"><div class="wrap">
+ <div><p class="eyebrow">Pour Ibaïa Café</p><h2>Ce site peut être en ligne dans 72 heures.</h2>
+  <p style="color:#cfc7ba;max-width:46ch">Vous venez de voir votre futur site. Nous y mettons vos vraies photos, votre carte ou vos prestations et vos textes, puis nous le publions à votre nom.</p>
+  <ul><li>Beau et rapide sur téléphone comme sur ordinateur</li><li>Vos horaires, l'itinéraire et l'appel en un clic</li><li>Visible sur Google, à votre nom de domaine</li><li>Hébergement inclus, aucun abonnement obligatoire</li></ul></div>
+ <div class="price"><p class="eyebrow" style="margin:0">Prix unique</p><div class="big">490 €</div>
+  <p>Payé seulement une fois le site validé et en ligne. Option entretien : 19 €/mois, facultative.</p>
+  <a class="btn" href="mailto:deventure66@gmail.com?subject=Mon%20site%20Iba%C3%AFa%20Caf%C3%A9">Je veux ce site</a><a class="btn ghost" href="https://wa.me/33622540966?text=Mon%20site%20Iba%C3%AFa%20Caf%C3%A9">WhatsApp</a>
+  <p style="margin:16px 0 0;font-size:14px">Benjamin Idan · +33 6 22 54 09 66 · <a href="https://idnbenjamin793-coder.github.io/devanture/">devanture</a></p></div>
+</div></aside>
+<a class='pill' href='#offre'>Ce site peut être le vôtre <span>· 490 €</span></a>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+ var el=document.getElementById('hours-data'), W=el?JSON.parse(el.textContent):null;
+ var now=new Date(), d=(now.getDay()+6)%7, m=now.getHours()*60+now.getMinutes();
+ var row=document.querySelector('.hours tr[data-d="'+d+'"]'); if(row) row.classList.add('today');
+ var st=document.querySelector('.status');
+ if(W&&st){
+  var names=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
+  function f(x){x=x%1440;var h=Math.floor(x/60),mm=x%60;return h+'h'+(mm?(mm<10?'0':'')+mm:'');}
+  var open=null;
+  W[d].forEach(function(r){var e=r[1]<=r[0]?r[1]+1440:r[1]; if(m>=r[0]&&m<e) open=r[1];});
+  W[(d+6)%7].forEach(function(r){ if(r[1]<=r[0]&&m<r[1]) open=r[1];});
+  if(open!==null){st.classList.add('open');st.innerHTML='<i></i><span><b>Ouvert maintenant</b> · jusqu’à '+f(open)+'</span>';}
+  else{
+   var txt=null;
+   for(var k=0;k<7&&!txt;k++){var dd=(d+k)%7;W[dd].forEach(function(r){ if(!txt&&(k>0||r[0]>m)) txt=(k===0?'aujourd’hui':k===1?'demain':names[dd])+' à '+f(r[0]);});}
+   st.innerHTML='<i></i><span><b>Fermé</b>'+(txt?' · ouvre '+txt:'')+'</span>';
+  }
+ }
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(x){io.observe(x);});
+ } else document.querySelectorAll('.rv').forEach(function(x){x.classList.add('in');});
+})();
+</script>
 </body>
 </html>
