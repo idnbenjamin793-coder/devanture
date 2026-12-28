@@ -66,6 +66,10 @@ h2{font:var(--hw) clamp(34px,4.6vw,58px)/1.04 var(--head);letter-spacing:var(--h
 .card img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s}.card:hover img{transform:scale(1.04)}
 .card .in{padding:22px 24px 26px}.card h3{font:var(--hw) 26px/1.15 var(--head);text-transform:var(--htt);letter-spacing:var(--hls);margin:0 0 8px}
 .card p{margin:0;color:var(--mute);font-size:16px}
+.menu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.menu li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.menu b{font:var(--hw) 23px/1.2 var(--head);text-transform:var(--htt);letter-spacing:var(--hls)}.menu p{margin:4px 0 0;color:var(--mute);font-size:15.5px}
+.menu span{font-weight:700;color:var(--acc-text);white-space:nowrap}
 .band{position:relative;min-height:min(70vh,620px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;padding:80px 0}
 .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.6))}
@@ -105,7 +109,7 @@ footer.site small{display:block;margin-top:28px;width:100%;font-size:13px}
  .hero .wrap,.about .wrap,.visit .wrap,.offer .wrap{grid-template-columns:1fr}
  .hero .shot{order:-1;aspect-ratio:4/3;max-height:none}.shape-arch .hero .shot img{border-radius:220px 220px 14px 14px}
  .shot .badge{left:12px;bottom:12px}
- .grid3{grid-template-columns:1fr}
+ .grid3,.menu{grid-template-columns:1fr}
  .about .pic{order:2}
 }
 @media (max-width:560px){nav.top .btn.small{display:none}.pill{left:12px;right:12px;justify-content:center}footer.site{padding-bottom:90px}}
@@ -145,7 +149,7 @@ footer.site small{display:block;margin-top:28px;width:100%;font-size:13px}
 
 <section class="items" id="selection"><div class="wrap">
  <div class="head rv"><div><p class="eyebrow">Nos spécialités </p><h2 style="margin:0">Le meilleur de la maison</h2></div><a class='btn' href='tel:+33240748365'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Commander</a></div>
- <div class="grid3"><article class='card rv'><img src='../../assets/photos/bakery-5.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Galette aux amandes</h3><p>Médaille d&#x27;or 2026</p></div></article><article class='card rv'><img src='../../assets/photos/bakery-6.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Viennoiseries <span class='ex'>exemple</span></h3><p>Croissants et pains au chocolat, dorés comme il faut.</p></div></article><article class='card rv'><img src='../../assets/photos/bakery-1.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Pâtisseries &amp; commandes <span class='ex'>exemple</span></h3><p>Gâteaux et entremets sur commande.</p></div></article></div>
+ <div class='grid3'><article class='card rv'><img src='../../assets/photos/bakery-5.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Galette aux amandes</h3><p>Médaille d&#x27;or 2026</p></div></article><article class='card rv'><img src='../../assets/photos/bakery-6.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Viennoiseries <span class='ex'>exemple</span></h3><p>Croissants et pains au chocolat, dorés comme il faut.</p></div></article><article class='card rv'><img src='../../assets/photos/bakery-1.webp' alt='' loading='lazy' width='600' height='400'><div class='in'><h3>Pâtisseries &amp; commandes <span class='ex'>exemple</span></h3><p>Gâteaux et entremets sur commande.</p></div></article></div>
 </div></section>
 
 <div class="band"><img src="../../assets/photos/bakery-2.webp" alt="" loading="lazy"><div class="wrap rv"><q>Chaque matin, le meilleur du four.</q><a class='btn' href='tel:+33240748365'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Commander</a></div></div>
